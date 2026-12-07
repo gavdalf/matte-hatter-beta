@@ -5,6 +5,10 @@
 **AI mattes of people and objects inside Nuke, running on your own Mac.**
 Made by **Gavin Whittaker**.
 
+[![Watch the Matte Hatter showcase on YouTube](https://img.youtube.com/vi/ZyVktStNWTA/maxresdefault.jpg)](https://youtu.be/ZyVktStNWTA)
+
+**[Watch the 1-minute showcase on YouTube](https://youtu.be/ZyVktStNWTA)**: every matte in it is a real Matte Hatter render.
+
 > **Beta.** Matte Hatter is free to download and use. Expect rough edges, and please
 > [report anything odd](../../issues).
 
