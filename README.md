@@ -11,7 +11,8 @@ Made by **Gavin Whittaker**.
 
 **[Watch the step-by-step tutorial on YouTube](https://youtu.be/4Y_ofDvxjc4)** (5½ minutes, with chapters): installing it, selecting and tracking, correcting a frame, the inputs, matte types, LTX Detail and baking.
 
-> **Beta.** Matte Hatter is free to download and use. Expect rough edges, and please
+> **Beta.** Matte Hatter is free for personal use and testing. Commercial use is by agreement during the beta
+> (see [Terms](#terms)). Expect rough edges, and please
 > [report anything odd](../../issues).
 
 ---
@@ -111,8 +112,9 @@ This is a beta, and your reports shape it. Please [open an issue](../../issues) 
 
 ## Terms
 
-Matte Hatter is free to use on any project, including paid work. It isn't open source. See
-[LICENSE.md](LICENSE.md).
+Free for personal projects, learning and testing. Using it for paid or client work, or in a studio, needs a quick
+agreement with me first; during the beta that's usually free. Get in touch at [mail@gavinwhittaker.info](mailto:mail@gavinwhittaker.info). After the beta, commercial use
+will need a paid licence. It isn't open source. See [LICENSE.md](LICENSE.md).
 
 ---
 

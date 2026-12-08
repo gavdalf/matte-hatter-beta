@@ -6,8 +6,14 @@ Matte Hatter ("the software") is a free beta. These terms apply to every beta re
 
 **What you can do**
 
-- Download, install and use the software for free on any number of your own computers.
-- Use it on any project, personal or commercial, including paid client work. You keep everything you make with it.
+- Download, install and use the software for free on any number of your own computers, for personal projects,
+  learning, and testing it out. You keep everything you make with it.
+
+**Commercial use: by agreement during the beta**
+
+Using the software for paid or client work, or inside a studio or company, needs a written agreement with Gavin
+Whittaker first. During the beta this is usually free: get in touch at [mail@gavinwhittaker.info](mailto:mail@gavinwhittaker.info), say who you are and what you'd like to
+use it for, and you'll get a reply with the terms. After the beta, commercial use will need a paid licence.
 
 **What you can't do**
 
@@ -24,5 +30,5 @@ from its use.
 licences; their notices are installed with it. SAM 3 is by Meta AI, MatAnyone 2 by S-Lab (Nanyang Technological
 University), ViTMatte by HUST Vision Lab, and the optional LTX Detail models, downloaded separately, by Lightricks.
 
-**Changes.** Later releases may come with different terms, and the final product may be paid. These beta terms keep
-applying to the beta releases you already downloaded.
+**Changes.** Later releases may come with different terms, and the final product will be paid for commercial use.
+Copies downloaded before 8 December 2026 keep the terms they came with.
