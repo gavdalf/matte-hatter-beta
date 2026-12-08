@@ -9,6 +9,8 @@ Made by **Gavin Whittaker**.
 
 **[Watch the 1-minute showcase on YouTube](https://youtu.be/ZyVktStNWTA)**: every matte in it is a real Matte Hatter render.
 
+**[Watch the step-by-step tutorial on YouTube](https://youtu.be/4Y_ofDvxjc4)** (5½ minutes, with chapters): installing it, selecting and tracking, correcting a frame, the inputs, matte types, LTX Detail and baking.
+
 > **Beta.** Matte Hatter is free to download and use. Expect rough edges, and please
 > [report anything odd](../../issues).
 
