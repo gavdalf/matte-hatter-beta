@@ -50,7 +50,7 @@ on an M4 Max with 64 GB, macOS 27 and Nuke 17.0v4. Other Macs and older macOS ve
 
 ## Download
 
-**[⬇ Download Matte Hatter 0.4.4 beta for Mac (Apple Silicon, 4.5 GB)](https://huggingface.co/Kyloe18/matte-hatter-beta/resolve/main/Matte-Hatter-0.4.4-beta-AppleSilicon.dmg)**
+**[⬇ Download Matte Hatter 0.4.5 beta for Mac (Apple Silicon, 4.5 GB)](https://huggingface.co/Kyloe18/matte-hatter-beta/resolve/main/Matte-Hatter-0.4.5-beta-AppleSilicon.dmg)**
 
 SHA-256: `951abf89c6e509eec4e7bb1fa36ae2dec743a66bb1d722cae5d55fbf839ba57a`
 
@@ -63,7 +63,7 @@ is in the [release notes](RELEASE-NOTES.md).
 2. Open the downloaded `.dmg`, then open **Matte Hatter Installer**. It is signed and notarised by Apple, so macOS
    opens it normally (the first time, macOS checks it for a minute or two).
 3. Optional: tick **Also install LTX Detail**. You can add it later instead.
-4. Click **Install 0.4.4** and wait for the confirmation. **Open Nuke** then opens Nuke for you.
+4. Click **Install 0.4.5** and wait for the confirmation. **Open Nuke** then opens Nuke for you.
 5. In Nuke, choose **Matte Hatter → Matte Hatter** from the Nodes menu (or press Tab and type *Matte Hatter*), and
    connect a Read node.
 

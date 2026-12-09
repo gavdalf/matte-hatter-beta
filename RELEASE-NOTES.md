@@ -1,8 +1,15 @@
 # Matte Hatter release notes
 
+## 0.4.5 beta (9 December 2026)
+
+- New beta terms: free for personal use and testing; commercial use is by agreement during the beta (see the Terms
+  in the README, or "Terms of use.txt" in the installer).
+- Updating from 0.4.4 keeps your settings and models. Restore takes you back to 0.4.4.
+- Nothing else changes: mattes, People and bakes are bit-identical to 0.4.4.
+
 ## 0.4.4 beta (3 December 2026): first public beta
 
-- **Free for everyone.** Matte Hatter no longer needs a licence. Download it, install it and use it on any project.
+- **No licence file needed.** Download it and install it.
 - The node's Licence line and the **Add licence…** menu item are gone.
 - Updating from 0.4.0 to 0.4.3 works as before. A licence file from an earlier version is ignored; you can leave it
   or delete it.
