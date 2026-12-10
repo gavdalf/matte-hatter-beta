@@ -1,5 +1,18 @@
 # Matte Hatter release notes
 
+## 0.4.6 beta (10 December 2026): beta tester fixes
+
+- Outside its processing range a node's matte is now empty (black) in every Preview mode, so several Matte Hatter
+  nodes combine cleanly. It used to pass the plate's own alpha through, which is usually white.
+  ([#1](https://github.com/gavdalf/matte-hatter-beta/issues/1))
+- **Cache location** sets where working results go, with a folder button. Left empty, it follows Nuke's disk cache
+  folder when that is on another drive. ([#3](https://github.com/gavdalf/matte-hatter-beta/issues/3))
+- **Bake folder** has a folder button and now defaults to Documents → Matte Hatter → Bakes.
+  ([#2](https://github.com/gavdalf/matte-hatter-beta/issues/2))
+- **Bake range** reads **Cancel Bake** while a bake runs. Process range, People and LTX Detail already had Cancel.
+  ([#4](https://github.com/gavdalf/matte-hatter-beta/issues/4))
+- Mattes inside the processing range are bit-identical to 0.4.5.
+
 ## 0.4.5 beta (9 December 2026)
 
 - New beta terms: free for personal use and testing; commercial use is by agreement during the beta (see the Terms

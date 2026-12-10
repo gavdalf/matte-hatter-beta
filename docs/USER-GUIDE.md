@@ -1,4 +1,4 @@
-# Matte Hatter 0.4.5 beta: user guide
+# Matte Hatter 0.4.6 beta: user guide
 
 AI mattes of people and objects inside Nuke, running on your Mac. Nothing is sent over the internet (the optional
 LTX Detail download is the only time Matte Hatter goes online).
@@ -15,7 +15,7 @@ LTX Detail download is the only time Matte Hatter goes online).
 2. Open the `.dmg`, then **Matte Hatter Installer**. It is signed and notarised by Apple. The first time, macOS checks
    it for a minute or two; some macOS versions also ask whether to open an app from the internet: click **Open**.
 3. The installer checks your Mac, macOS, Nuke 17 and free space, then shows one main button: **Install**,
-   **Update to 0.4.5**, **Repair** or **Open Nuke**, depending on what is already there.
+   **Update to 0.4.6**, **Repair** or **Open Nuke**, depending on what is already there.
 4. Optional: tick **Also install LTX Detail** first (see below), or add it later.
 
 Everything goes into your own Library folder, `~/Library/Application Support/MatteLab`, with one marked block in
@@ -94,7 +94,13 @@ keeps its ordinary matte. **Remove LTX Detail** frees the disk space again.
 ## Keeping your mattes
 - Working results last until Nuke quits, then the temporary folder is removed. To keep frames, **Bake range** or
   render a Write node.
-- **Bake range** writes the matte for the processing range. **Bake format** chooses EXR (alpha, cutout, or source +
+- **Cache location** (in **Bake and playback**) chooses where working results go. Pick a fast drive with plenty of
+  space. Left empty, Matte Hatter uses Nuke's disk cache folder (**Preferences → Performance → Caching**) if that is
+  on another drive, otherwise your user Caches folder. Changing it starts a fresh cache, so track or process again.
+  To use it for every new node, set it as a knob default.
+- Outside its processing range a node's matte is empty (black), so several Matte Hatter nodes combine cleanly.
+- **Bake range** writes the matte for the processing range to **Bake folder** (use its folder button; the default is
+  Documents → Matte Hatter → Bakes). While it runs, the button reads **Cancel Bake**. **Bake format** chooses EXR (alpha, cutout, or source +
   alpha; half float unless you tick **32-bit float EXR**) or a 16-bit or 8-bit PNG mask.
   **Create Read node** adds a Read of the baked frames to your script.
 - Bakes, Write renders and LTX Detail results stay until you delete them.
