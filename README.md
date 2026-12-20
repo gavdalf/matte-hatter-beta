@@ -26,8 +26,6 @@ Made by **Gavin Whittaker**.
   leave one out of the final matte.
 - **Correct it on the frame.** **Keep area** and **Remove area** points fix a frame where the tracking slips, and the
   fix carries on through the shot.
-- **People enhancement (optional).** For a selected person, **Process people** runs MatAnyone 2 over the range for
-  steadier, more detailed hair and body edges. Turn it on and off to compare.
 - **LTX Detail (optional).** High-detail hair refinement with the LTX-2.5 video model, for Macs with 64 GB of memory.
   See [LTX Detail](#ltx-detail-optional) below.
 - **Apple Vision modes.** Quick foreground, people and interactive mattes using Apple's own frameworks.
@@ -42,7 +40,7 @@ Everything runs locally on your Mac. Nothing is uploaded anywhere.
 |---|---|
 | Mac | Apple Silicon (M1 or later), macOS 15 or later |
 | Nuke | Nuke 17 |
-| Disk | About 5.2 GB for the install, and at least 20 GB free for your first shot (caches and baked frames) |
+| Disk | About 5.1 GB for the install, and at least 20 GB free for your first shot (caches and baked frames) |
 | LTX Detail (optional) | 64 GB of memory and about 45 GB more disk space |
 
 The installer checks your Mac, macOS, Nuke and free space before it installs anything. Matte Hatter has been tested
@@ -50,9 +48,9 @@ on an M4 Max with 64 GB, macOS 27 and Nuke 17.0v4. Other Macs and older macOS ve
 
 ## Download
 
-**[⬇ Download Matte Hatter 0.4.6 beta for Mac (Apple Silicon, 4.5 GB)](https://huggingface.co/Kyloe18/matte-hatter-beta/resolve/main/Matte-Hatter-0.4.6-beta-AppleSilicon.dmg)**
+**[⬇ Download Matte Hatter 0.4.10 beta for Mac (Apple Silicon, 4.4 GB)](https://huggingface.co/Kyloe18/matte-hatter-beta/resolve/main/Matte-Hatter-0.4.10-beta-AppleSilicon.dmg)**
 
-SHA-256: `951abf89c6e509eec4e7bb1fa36ae2dec743a66bb1d722cae5d55fbf839ba57a`
+SHA-256: `f40816b65dc52ccedfb631a90e83b7952b95e551e1c3d222a54853257e55b1f2`
 
 The download is large because it includes the AI models and a private copy of Python. What changed in each version
 is in the [release notes](RELEASE-NOTES.md).
@@ -63,7 +61,7 @@ is in the [release notes](RELEASE-NOTES.md).
 2. Open the downloaded `.dmg`, then open **Matte Hatter Installer**. It is signed and notarised by Apple, so macOS
    opens it normally (the first time, macOS checks it for a minute or two).
 3. Optional: tick **Also install LTX Detail**. You can add it later instead.
-4. Click **Install 0.4.6** and wait for the confirmation. **Open Nuke** then opens Nuke for you.
+4. Click **Install 0.4.10** and wait for the confirmation. **Open Nuke** then opens Nuke for you.
 5. In Nuke, choose **Matte Hatter → Matte Hatter** from the Nodes menu (or press Tab and type *Matte Hatter*), and
    connect a Read node.
 
@@ -119,7 +117,6 @@ will need a paid licence. It isn't open source. See [LICENSE.md](LICENSE.md).
 ---
 
 Matte Hatter is built on [SAM 3](https://github.com/facebookresearch/sam3) from Meta AI,
-[MatAnyone 2](https://github.com/pq-yang/MatAnyone2) from S-Lab, Nanyang Technological University,
 [ViTMatte](https://github.com/hustvl/ViTMatte), [MEMatte](https://github.com/linyiheng123/MEMatte) and [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) from
 Lightricks. Nuke is a trademark of The Foundry, and Matte Hatter isn't affiliated with The Foundry.
 

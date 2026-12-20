@@ -1,4 +1,4 @@
-# Matte Hatter 0.4.6 beta: user guide
+# Matte Hatter 0.4.10 beta: user guide
 
 AI mattes of people and objects inside Nuke, running on your Mac. Nothing is sent over the internet (the optional
 LTX Detail download is the only time Matte Hatter goes online).
@@ -6,7 +6,7 @@ LTX Detail download is the only time Matte Hatter goes online).
 ## Requirements
 - A Mac with Apple Silicon (M1 or later), macOS 15 or later
 - Nuke 17
-- About 5.2 GB of disk space for the install, plus room for caches and baked frames. Keep at least 20 GB free for
+- About 5.1 GB of disk space for the install, plus room for caches and baked frames. Keep at least 20 GB free for
   your first shot.
 - LTX Detail only: 64 GB of memory and about 45 GB more disk space
 
@@ -15,7 +15,7 @@ LTX Detail download is the only time Matte Hatter goes online).
 2. Open the `.dmg`, then **Matte Hatter Installer**. It is signed and notarised by Apple. The first time, macOS checks
    it for a minute or two; some macOS versions also ask whether to open an app from the internet: click **Open**.
 3. The installer checks your Mac, macOS, Nuke 17 and free space, then shows one main button: **Install**,
-   **Update to 0.4.6**, **Repair** or **Open Nuke**, depending on what is already there.
+   **Update to 0.4.10**, **Repair** or **Open Nuke**, depending on what is already there.
 4. Optional: tick **Also install LTX Detail** first (see below), or add it later.
 
 Everything goes into your own Library folder, `~/Library/Application Support/MatteLab`, with one marked block in
@@ -32,7 +32,7 @@ need to stay open while you work.
 1. In Nuke, choose **Matte Hatter → Matte Hatter** from the Nodes menu, or press Tab and type *Matte Hatter*.
    Connect a Read node and view the Matte Hatter node.
 2. **Processing range:** **Set range from** copies the Input, Project or Viewer In/Out range into From and To, or type
-   them. Tracking, People and Bake all use this range. Start with a short section of your shot.
+   them. Tracking, LTX Detail and Bake all use this range. Start with a short section of your shot.
 3. **Select the subject:** the **Viewer tool** is **Add box** on a new node. Drag a box around the subject in the
    Viewer. **Add point** clicks a point instead; **Point selects** sets how much a point takes (the whole object, a
    large part, a part, or a tiny detail).
@@ -65,13 +65,6 @@ Viewer tells you which frame to go to: go there, press **Start tracking** and pl
   and **Hard selection** use the tracked shape directly.
 - **Clean selection** and **Finish edges** hold the settings for filling holes, steadying moving edges and following
   image detail. New nodes start with settings that suit most shots.
-
-## People enhancement (optional)
-For one selected person, press **Process people**. It runs MatAnyone 2 over the processing range. When it finishes,
-turn on **Use people enhancement**; turn it off to compare with the base matte.
-
-After heavy smoke or a full occlusion, people enhancement can lose some of the body. Compare with the base matte, and
-add a **Keep area** correction where needed.
 
 ## LTX Detail (optional)
 High-detail hair refinement for the main subject of the shot, using the LTX-2.5 video model. It needs 64 GB of

@@ -1,5 +1,17 @@
 # Matte Hatter release notes
 
+## 0.4.10 beta (20 December 2026): steadier Pause and Start, People enhancement removed
+
+- Pausing while a frame is being replaced, then pressing **Start**, now always rebuilds that frame. Before, a late
+  Pause could bring back the wrong matte.
+- Pressing **Start** refreshes the Viewer, so the recovered matte appears without scrubbing the timeline.
+- Going back to a shot that is already tracked no longer tracks the same frames twice (about 30% faster to return).
+- Fixes a Nuke 17 crash when reopening some saved scripts, and repeated Viewer progress errors while Nuke is idle.
+- **People enhancement (MatAnyone 2) is removed.** Updating deletes its files (about 200 MB). Scripts saved with it
+  open normally and use the ordinary matte; add a **Keep area** correction where you relied on it.
+- Mattes, models, LTX Detail and settings are otherwise unchanged. **More → Restore** in the installer goes back to
+  your previous version.
+
 ## 0.4.6 beta (10 December 2026): beta tester fixes
 
 - Outside its processing range a node's matte is now empty (black) in every Preview mode, so several Matte Hatter
