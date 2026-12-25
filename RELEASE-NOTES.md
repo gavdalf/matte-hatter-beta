@@ -1,5 +1,23 @@
 # Matte Hatter release notes
 
+## 0.4.11 beta (21 December 2026): faster tracking and LTX Detail
+
+- **Tracking is about a third faster.** Once tracking is running, a 4K frame takes about 1.0 s instead of 1.5 s
+  (M4 Max, Nuke 17).
+- **LTX Detail is up to about 30% faster, depending on the shot.** In same-drive tests a 9-frame HD green-screen
+  shot went from about 6 minutes to about 4, a small 720×405 shot was about 15–20% faster, and another HD shot took
+  about the same time. It uses about 1.4 GB more memory while running.
+- **Mattes look the same.** Every change was checked frame by frame against 0.4.10. In a test set up in advance on
+  three short shots (9 frames each, HD and smaller) not used while making it faster, no matte pixel differed by more
+  than 0.05 (out of 1). In the installed 4K tracking test the largest difference was below one 8-bit step. Elsewhere
+  the hard-edged **inside selection** output (Grow 0) can flip an isolated pixel where the matte sits exactly on its
+  0.5 cut. Not yet tested: longer ranges, unseen 4K footage, and a second Mac.
+- **Already using LTX Detail?** After updating, choose **Install LTX Detail** once (Installer → More, or the node). It
+  reuses the model files already on your Mac: no download, no token, about a minute.
+- The first track after updating Matte Hatter or macOS takes a little longer (about 20 seconds on an M4 Max, up to a
+  minute on older Macs) while the faster matte model is prepared for your Mac.
+- **More → Restore** in the installer goes back to your previous version.
+
 ## 0.4.10 beta (20 December 2026): steadier Pause and Start, People enhancement removed
 
 - Pausing while a frame is being replaced, then pressing **Start**, now always rebuilds that frame. Before, a late

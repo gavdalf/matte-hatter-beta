@@ -1,4 +1,4 @@
-# Matte Hatter 0.4.10 beta: user guide
+# Matte Hatter 0.4.11 beta: user guide
 
 AI mattes of people and objects inside Nuke, running on your Mac. Nothing is sent over the internet (the optional
 LTX Detail download is the only time Matte Hatter goes online).
@@ -15,7 +15,7 @@ LTX Detail download is the only time Matte Hatter goes online).
 2. Open the `.dmg`, then **Matte Hatter Installer**. It is signed and notarised by Apple. The first time, macOS checks
    it for a minute or two; some macOS versions also ask whether to open an app from the internet: click **Open**.
 3. The installer checks your Mac, macOS, Nuke 17 and free space, then shows one main button: **Install**,
-   **Update to 0.4.10**, **Repair** or **Open Nuke**, depending on what is already there.
+   **Update to 0.4.11**, **Repair** or **Open Nuke**, depending on what is already there.
 4. Optional: tick **Also install LTX Detail** first (see below), or add it later.
 
 Everything goes into your own Library folder, `~/Library/Application Support/MatteLab`, with one marked block in
@@ -80,7 +80,7 @@ memory and about 20 GB of it free while it runs: close large apps first.
   and keeps the token in your Keychain. The download can be paused and resumes where it stopped.
 - **Use files I already have…** installs from a folder that holds the model files. Nothing is downloaded.
 
-**Using it:** press **Process LTX detail** (about 4.5 minutes for 9 frames at 1080p), then turn on **Use LTX Detail**
+**Using it:** press **Process LTX detail** (about 4 minutes for 9 frames at 1080p), then turn on **Use LTX Detail**
 to compare. Only the main subject (the one that fills most of the frame over the shot) is refined; every other object
 keeps its ordinary matte. **Remove LTX Detail** frees the disk space again.
 
